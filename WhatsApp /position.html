@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+    <html>
+    
+    <head>
+      
+      <title>position</title>
+    </head>
+    
+    <body>
+      
+      <p class="top">top</p>
+      <p class="center1">center1</p>
+      <p class="center2">center2</p>
+     <p class="bottom">bottom</p>
+    </body>
+    
+    </html>
+    <style> 
+    body{
+      height:1000px;
+    }
+      .top{
+        background-color:lightblue;
+        margin-top: 0;
+      }
+      .center1{
+        background-color: lightcyan;
+        height:200px;
+      }
+      .center2{
+        background-color: lightgreen;
+        height:200px;
+      }
+      .bottom{
+        background-color: lightcoral;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 10000000;
+      }
+    </style>
